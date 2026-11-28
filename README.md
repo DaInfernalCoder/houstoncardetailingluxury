@@ -5,7 +5,7 @@ Dependency-free marketing site for a Houston, Texas mobile auto detailing servic
 ## Confirmed public facts
 
 - Phone: +1 346-509-5621
-- Booking: https://cal.com/sumitdatta/auto-detail-service
+- Booking: https://houstoncardetailingluxury.shop/scheduling
 - Service area: Houston, Texas
 - Public street address: not listed
 - Proposed domain: `houstoncardetailingluxury.shop` pending availability, price check, and approval

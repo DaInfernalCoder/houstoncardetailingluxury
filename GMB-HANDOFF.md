@@ -11,7 +11,7 @@ Build and launch a polished, call-led mobile auto detailing website and Google B
 - Primary market: Houston, Texas
 - Street address: 2211 Augusta Dr, Houston, TX 77057
 - Phone: +1 346-509-5621
-- Booking link: https://cal.com/sumitdatta/auto-detail-service
+- Booking link: https://houstoncardetailingluxury.shop/scheduling
 - Proposed domain: `houstoncardetailingluxury.shop`
 - Domain registration settings when approved: one year, high privacy with consent, `autoRenew: false`
 
