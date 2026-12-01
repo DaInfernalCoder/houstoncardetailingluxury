@@ -16,3 +16,10 @@ node_modules
 /scripts/preflight_site.py
 .github
 markdown.mjs
+/seo
+/storefront-photos
+/Icon*
+/assets/Icon*
+/scripts/Icon*
+/.env*
+/Products and Services.md

@@ -1,16 +1,37 @@
 # Houston Mobile Car Detailing Luxury
-> Appointment-based mobile vehicle detailing with truth-checked service pages.
 
-## Main pages
-- [Home](https://houstoncardetailingluxury.shop/)
-- [Services](https://houstoncardetailingluxury.shop/services/)
-- [Interior Car Detailing](https://houstoncardetailingluxury.shop/services/interior-car-detailing/)
-- [Exterior Car Detailing](https://houstoncardetailingluxury.shop/services/exterior-car-detailing/)
-- [Mobile Car Wash](https://houstoncardetailingluxury.shop/services/mobile-car-wash/)
-- [Headlight Restoration & Polishing](https://houstoncardetailingluxury.shop/services/headlight-restoration/)
-- [About](https://houstoncardetailingluxury.shop/about/)
-- [Contact](https://houstoncardetailingluxury.shop/contact/)
+> Mobile car detailing in Houston, Texas for owners who care about finish and trim: interior detailing, exterior hand wash and detail, mobile car wash and headlight restoration, served in Uptown-Galleria, River Oaks, Tanglewood and Montrose.
 
-## Verified identity
+## Business facts
+- Name: Houston Mobile Car Detailing Luxury
 - Address: 2211 Augusta Dr, Houston, TX 77057
 - Phone: +1 346-509-5621
+- Booking: https://houstoncardetailingluxury.shop/scheduling
+- Pricing: Basic Detail $200, Premium Detail $250, Exterior Wash add-on $50
+- Service areas: Uptown-Galleria, River Oaks, Tanglewood, Montrose
+
+## Services
+- [Interior Car Detailing](https://houstoncardetailingluxury.shop/services/interior-car-detailing/): Vacuuming, steam, shampoo and leather care for cabins that are used and loved.
+- [Exterior Car Detailing](https://houstoncardetailingluxury.shop/services/exterior-car-detailing/): Hand wash, wheels, tires and a spot-free dry for paint you want to protect.
+- [Mobile Car Wash](https://houstoncardetailingluxury.shop/services/mobile-car-wash/): A proper hand wash at your home, office or garage, scheduled around your day.
+- [Headlight Restoration & Polishing](https://houstoncardetailingluxury.shop/services/headlight-restoration/): Polishing for hazy, yellowed headlight lenses so the front of the car looks sharp again.
+
+## Locations
+- [Uptown-Galleria](https://houstoncardetailingluxury.shop/locations/uptown-galleria-tx/): Post Oak Boulevard towers, valet culture and cars that live in parking garages.
+- [River Oaks](https://houstoncardetailingluxury.shop/locations/river-oaks-tx/): Historic estates, long driveways and oak-lined streets along Buffalo Bayou.
+- [Tanglewood](https://houstoncardetailingluxury.shop/locations/tanglewood-tx/): Tree-covered streets west of Post Oak with family cars and weekend drivers.
+- [Montrose](https://houstoncardetailingluxury.shop/locations/montrose-tx/): Bungalows, street parking and a short hop to the Museum District.
+
+## Pages
+- [Home](https://houstoncardetailingluxury.shop/)
+- [Services](https://houstoncardetailingluxury.shop/services/)
+- [Locations](https://houstoncardetailingluxury.shop/locations/)
+- [About](https://houstoncardetailingluxury.shop/about/)
+- [Reviews](https://houstoncardetailingluxury.shop/reviews/)
+- [Gallery](https://houstoncardetailingluxury.shop/gallery/)
+- [FAQ](https://houstoncardetailingluxury.shop/faq/)
+- [Contact](https://houstoncardetailingluxury.shop/contact/)
+- [Blog](https://houstoncardetailingluxury.shop/blog/)
+- [Caring for a Garage-Kept Car in Houston](https://houstoncardetailingluxury.shop/blog/garage-kept-car-care-houston/)
+- [Why Houston Sun Clouds Headlights](https://houstoncardetailingluxury.shop/blog/headlight-haze-houston-sun/)
+- [How to Choose a Mobile Detailer in Houston](https://houstoncardetailingluxury.shop/blog/choosing-a-mobile-detailer-houston/)

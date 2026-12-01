@@ -1,18 +1,41 @@
 {
   "config": {
-    "cleanUrls": true,
-    "trailingSlash": false,
     "headers": [
       {
         "source": "/(.*)",
         "headers": [
           {
+            "key": "Strict-Transport-Security",
+            "value": "max-age=31536000; includeSubDomains"
+          },
+          {
             "key": "X-Content-Type-Options",
             "value": "nosniff"
           },
           {
+            "key": "X-Frame-Options",
+            "value": "SAMEORIGIN"
+          },
+          {
             "key": "Referrer-Policy",
             "value": "strict-origin-when-cross-origin"
+          },
+          {
+            "key": "Permissions-Policy",
+            "value": "camera=(), microphone=(), geolocation=()"
+          },
+          {
+            "key": "Content-Security-Policy",
+            "value": "default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https:; connect-src 'self' https://cloudflareinsights.com; frame-ancestors 'self'; base-uri 'self'; form-action 'self'"
+          }
+        ]
+      },
+      {
+        "source": "/assets/(.*)",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "public, max-age=86400"
           }
         ]
       }
@@ -49,22 +72,60 @@
     }
   ],
   "files": [
+    "/404.html",
+    "/a41c7d09e2b84f6a9c3d5e17b08f2c64.txt",
     "/about/index.html",
+    "/assets/black-alloy-wheel-yellow-caliper-clean-sm.webp",
+    "/assets/black-alloy-wheel-yellow-caliper-clean.webp",
+    "/assets/black-car-hood-foam-rinse-detail-sm.webp",
+    "/assets/black-car-hood-foam-rinse-detail.webp",
+    "/assets/black-hood-badge-clean-paint-closeup-sm.webp",
+    "/assets/black-hood-badge-clean-paint-closeup.webp",
+    "/assets/black-sports-car-foam-wash-houston-driveway-sm.webp",
+    "/assets/black-sports-car-foam-wash-houston-driveway.webp",
     "/assets/favicon.svg",
-    "/assets/hero-foam.jpg",
     "/assets/logo.svg",
-    "/assets/process-wheel.jpg",
-    "/assets/service-foam.jpg",
-    "/assets/service-interior.jpg",
-    "/assets/service-polish.jpg",
+    "/assets/microfiber-cloth-black-paint-finish-sm.webp",
+    "/assets/microfiber-cloth-black-paint-finish.webp",
+    "/assets/performance-car-cabin-steering-wheel-clean-sm.webp",
+    "/assets/performance-car-cabin-steering-wheel-clean.webp",
+    "/assets/rotary-polisher-light-paint-panel-sm.webp",
+    "/assets/rotary-polisher-light-paint-panel.webp",
+    "/assets/sports-car-garage-driveway-wash-visit-sm.webp",
+    "/assets/sports-car-garage-driveway-wash-visit.webp",
+    "/blog/choosing-a-mobile-detailer-houston/index.html",
+    "/blog/garage-kept-car-care-houston/index.html",
+    "/blog/headlight-haze-houston-sun/index.html",
+    "/blog/index.html",
     "/contact/index.html",
+    "/faq/index.html",
+    "/gallery/index.html",
     "/index.html",
     "/llms.txt",
-    "/portfolio-components.css",
-    "/portfolio-components.js",
+    "/locations/index.html",
+    "/locations/montrose-tx/exterior-car-detailing-montrose/index.html",
+    "/locations/montrose-tx/headlight-restoration-montrose/index.html",
+    "/locations/montrose-tx/index.html",
+    "/locations/montrose-tx/interior-car-detailing-montrose/index.html",
+    "/locations/montrose-tx/mobile-car-wash-montrose/index.html",
+    "/locations/river-oaks-tx/exterior-car-detailing-river-oaks/index.html",
+    "/locations/river-oaks-tx/headlight-restoration-river-oaks/index.html",
+    "/locations/river-oaks-tx/index.html",
+    "/locations/river-oaks-tx/interior-car-detailing-river-oaks/index.html",
+    "/locations/river-oaks-tx/mobile-car-wash-river-oaks/index.html",
+    "/locations/tanglewood-tx/exterior-car-detailing-tanglewood/index.html",
+    "/locations/tanglewood-tx/headlight-restoration-tanglewood/index.html",
+    "/locations/tanglewood-tx/index.html",
+    "/locations/tanglewood-tx/interior-car-detailing-tanglewood/index.html",
+    "/locations/tanglewood-tx/mobile-car-wash-tanglewood/index.html",
+    "/locations/uptown-galleria-tx/exterior-car-detailing-uptown/index.html",
+    "/locations/uptown-galleria-tx/headlight-restoration-uptown/index.html",
+    "/locations/uptown-galleria-tx/index.html",
+    "/locations/uptown-galleria-tx/interior-car-detailing-uptown/index.html",
+    "/locations/uptown-galleria-tx/mobile-car-wash-uptown/index.html",
+    "/reviews/index.html",
     "/robots.txt",
     "/script.js",
-    "/seo-pages.css",
     "/services/exterior-car-detailing/index.html",
     "/services/headlight-restoration/index.html",
     "/services/index.html",
